@@ -26,7 +26,9 @@ These affect in-game tick values. You shouldn't really need them, but they are h
 
 # Debug
 
-Options meant for debugging or advanced usage
+> [!WARNING]
+>
+> These are options meant for debugging or advanced usage.
 
 ## Toggles
 
