@@ -22,3 +22,17 @@ These affect in-game tick values. You shouldn't really need them, but they are h
 * **Offset**: Offsets the actual tick value. If your game is crashing because you started it before the first morning, set the offset to 24000 (this adjusts game time a whole day ahead).
 
 # Debug
+
+Options meant for debugging or advanced usage
+
+## Toggles
+
+* **Set time**: Enables setting the in-game time in absolute ticks.
+* **Brute-force set time**: Sets the game time every tick if enabled. Rough and may be buggy.
+* **Set rate**: Enables setting the rate at which in-game time advances. Uses [Custom Time Cycle](https://modrinth.com/mod/customtimecycle).
+* **Prevent sleeping**: Prevents players from skipping the night by sleeping.
+
+## API result properties
+
+* **Sunrise**: Specifies the JSON property to look up for the time of sunrise.
+* **Sunset**: Specifies the JSON property to look up for the time of sunset.
