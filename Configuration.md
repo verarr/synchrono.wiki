@@ -46,6 +46,7 @@ These affect in-game tick values. You shouldn't really need them, but they are h
 * **Brute-force set time** (`bruteForce`): Sets the game time every tick if enabled. Rough and may be buggy.
 * **Set rate** (`setRate`): Enables setting the rate at which in-game time advances. Uses [Custom Time Cycle](https://modrinth.com/mod/customtimecycle).
 * **Prevent sleeping** (`preventSleep`): Prevents players from skipping the night by sleeping.
+* **Remove conflicting commands** (`removeCommands`): Remove some commands (currently `/timecycle`) that interfere with this mod.
 
 ## API result properties
 
