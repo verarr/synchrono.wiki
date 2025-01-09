@@ -15,14 +15,24 @@ Use internet search to find them. [geodatos.net](https://www.geodatos.net/en/coo
 
 # Game Time
 
-* **Enabled** (`gametime_enabled`): Enables setting the in-game time. Disabling this effectively disables the whole mod.
+* **Enabled** (`gametimeEnabled`): Enables setting the in-game time. Disabling this effectively disables the whole mod.
 
 ## Time modifiers
 
 These affect in-game tick values. You shouldn't really need them, but they are here in case you would like to use them.
 
 * **Scalar** (`scalar`): Scales the actual tick value by a factor.
-* **Offset** (`offset_ticks`): Offsets the actual tick value. If your game is crashing because you started it before the first morning, set the offset to 24000 (this adjusts game time a whole day ahead).
+* **Offset** (`offsetTicks`): Offsets the actual tick value. If your game is crashing because you started it before the first morning, set the offset to 24000 (this adjusts game time a whole day ahead).
+
+## Miscellaneous
+
+* **Adjusted Phantom Spawns** (`adjustedPhantomSpawnsIntegration`): Automagically change phantoms to spawn after 3 real-life days. Only works when [Adjusted Phantom Spawns](https://modrinth.com/mod/adjusted-phantom-spawns) is installed.
+
+# Weather
+
+* **Enabled** (`weatherEnabled`): Enables updating in-game weather according to real-life conditions.
+* **Weather Model** (`weatherModel`): Which model to use when mapping real-life weather conditions into in-game weather states. Possible values are:
+  * `VANILLA` - clear weather, rain, and thunder
 
 # Debug
 
@@ -32,12 +42,12 @@ These affect in-game tick values. You shouldn't really need them, but they are h
 
 ## Toggles
 
-* **Set time** (`set_time`): Enables setting the in-game time in absolute ticks.
-* **Brute-force set time** (`brute_force`): Sets the game time every tick if enabled. Rough and may be buggy.
-* **Set rate** (`set_rate`): Enables setting the rate at which in-game time advances. Uses [Custom Time Cycle](https://modrinth.com/mod/customtimecycle).
-* **Prevent sleeping** (`prevent_sleep`): Prevents players from skipping the night by sleeping.
+* **Set time** (`setTime`): Enables setting the in-game time in absolute ticks.
+* **Brute-force set time** (`bruteForce`): Sets the game time every tick if enabled. Rough and may be buggy.
+* **Set rate** (`setRate`): Enables setting the rate at which in-game time advances. Uses [Custom Time Cycle](https://modrinth.com/mod/customtimecycle).
+* **Prevent sleeping** (`preventSleep`): Prevents players from skipping the night by sleeping.
 
 ## API result properties
 
-* **Sunrise** (`sunrise_property`): Specifies the JSON property to look up for the time of sunrise.
-* **Sunset** (`sunset_property`): Specifies the JSON property to look up for the time of sunset.
+* **Sunrise** (`sunriseProperty`): Specifies the JSON property to look up for the time of sunrise.
+* **Sunset** (`sunsetProperty`): Specifies the JSON property to look up for the time of sunset.
